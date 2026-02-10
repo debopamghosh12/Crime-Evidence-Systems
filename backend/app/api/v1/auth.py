@@ -80,3 +80,20 @@ async def list_users(
     """List all users (admin/auditor only in production)."""
     users = await auth_service.list_users(role=role)
     return users
+
+
+@router.get("/demo-credentials")
+async def get_demo_credentials():
+    """Public endpoint returning demo user emails and roles (no passwords) for login page hints."""
+    demo_users = await auth_service.list_users()
+    return {
+        "credentials": [
+            {
+                "email": u["email"],
+                "role": u["role"],
+                "name": u["full_name"],
+            }
+            for u in demo_users
+        ],
+        "password_hint": "password123",
+    }

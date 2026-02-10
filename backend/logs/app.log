@@ -2,3 +2,42 @@
 2026-02-11 02:35:46.803 | INFO     | app.services.ipfs:__init__:26 - IPFS Mock Service initialized. Storage: E:\PROJECTS FOR DEBOPAM\Crime systems\backend\mock_ipfs_storage
 2026-02-11 02:35:46.809 | INFO     | app.services.blockchain:__init__:24 - Blockchain Mock Service initialized (in-memory ledger)
 2026-02-11 02:35:46.810 | INFO     | app.api.v1.evidence:_seed_demo_evidence:133 - Seeded 5 demo evidence items
+2026-02-11 02:38:09.680 | INFO     | app.services.auth:_seed_demo_users:80 - Seeded 5 demo users
+2026-02-11 02:38:09.718 | INFO     | app.services.ipfs:__init__:26 - IPFS Mock Service initialized. Storage: E:\PROJECTS FOR DEBOPAM\Crime systems\backend\mock_ipfs_storage
+2026-02-11 02:38:09.721 | INFO     | app.services.blockchain:__init__:24 - Blockchain Mock Service initialized (in-memory ledger)
+2026-02-11 02:38:09.721 | INFO     | app.api.v1.evidence:_seed_demo_evidence:133 - Seeded 5 demo evidence items
+2026-02-11 02:38:09.814 | INFO     | app.main:startup:51 - 🚀 Crime Evidence Management API starting in development mode
+2026-02-11 02:38:09.814 | INFO     | app.main:startup:52 - 📄 API docs: http://0.0.0.0:8000/api/docs
+2026-02-11 02:40:29.969 | INFO     | app.services.auth:login:132 - User logged in: officer@evidence.gov
+2026-02-11 02:41:02.781 | WARNING  | app.services.ipfs:download_file:51 - File not found in mock IPFS: Qm9d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f
+2026-02-11 02:41:02.782 | INFO     | app.api.v1.blockchain:verify_evidence_integrity:64 - Evidence verification: EV-2026-00004 → PASSED
+2026-02-11 02:41:08.088 | WARNING  | app.services.ipfs:download_file:51 - File not found in mock IPFS: Qm3f2b1c0d9e8f7a6b5c4d3e2f1a0b9c8d7e6f5a4b3c
+2026-02-11 02:41:08.089 | INFO     | app.api.v1.blockchain:verify_evidence_integrity:64 - Evidence verification: EV-2026-00002 → PASSED
+2026-02-11 02:41:53.770 | INFO     | app.services.ipfs:upload_file:44 - File uploaded to mock IPFS: Qm9ead8fdd3f5d8594e7f03f394ffaffd2a75362567e85 (2025-08-07 23-17-03.mkv, 407787 bytes)
+2026-02-11 02:41:53.786 | INFO     | app.services.blockchain:register_evidence:79 - Evidence registered on blockchain: EV-2026-24200 (tx: 0x7f3b7ebc5521442fa5ffb8be74e494fc)
+2026-02-11 02:41:53.805 | INFO     | app.api.v1.evidence:register_evidence:262 - Evidence registered: EV-2026-24200 for case Test
+2026-02-11 02:55:00.234 | INFO     | app.main:shutdown:57 - Application shutting down
+2026-02-11 02:55:05.737 | INFO     | app.services.auth:_seed_demo_users:80 - Seeded 5 demo users
+2026-02-11 02:55:05.795 | INFO     | app.services.ipfs:__init__:26 - IPFS Mock Service initialized. Storage: E:\PROJECTS FOR DEBOPAM\Crime systems\backend\mock_ipfs_storage
+2026-02-11 02:55:05.799 | INFO     | app.services.blockchain:__init__:24 - Blockchain Mock Service initialized (in-memory ledger)
+2026-02-11 02:55:05.800 | INFO     | app.api.v1.evidence:_seed_demo_evidence:133 - Seeded 5 demo evidence items
+2026-02-11 02:55:05.906 | INFO     | app.main:startup:51 - 🚀 Crime Evidence Management API starting in development mode
+2026-02-11 02:55:05.908 | INFO     | app.main:startup:52 - 📄 API docs: http://0.0.0.0:8000/api/docs
+2026-02-11 02:55:06.281 | INFO     | app.main:shutdown:57 - Application shutting down
+2026-02-11 02:55:11.195 | INFO     | app.services.auth:_seed_demo_users:80 - Seeded 5 demo users
+2026-02-11 02:55:11.233 | INFO     | app.services.ipfs:__init__:26 - IPFS Mock Service initialized. Storage: E:\PROJECTS FOR DEBOPAM\Crime systems\backend\mock_ipfs_storage
+2026-02-11 02:55:11.235 | INFO     | app.services.blockchain:__init__:24 - Blockchain Mock Service initialized (in-memory ledger)
+2026-02-11 02:55:11.236 | INFO     | app.api.v1.evidence:_seed_demo_evidence:133 - Seeded 5 demo evidence items
+2026-02-11 02:55:11.349 | INFO     | app.main:startup:51 - 🚀 Crime Evidence Management API starting in development mode
+2026-02-11 02:55:11.350 | INFO     | app.main:startup:52 - 📄 API docs: http://0.0.0.0:8000/api/docs
+2026-02-11 02:55:11.451 | INFO     | app.main:shutdown:57 - Application shutting down
+2026-02-11 02:55:16.131 | INFO     | app.services.auth:_seed_demo_users:80 - Seeded 5 demo users
+2026-02-11 02:55:16.170 | INFO     | app.services.ipfs:__init__:26 - IPFS Mock Service initialized. Storage: E:\PROJECTS FOR DEBOPAM\Crime systems\backend\mock_ipfs_storage
+2026-02-11 02:55:16.172 | INFO     | app.services.blockchain:__init__:24 - Blockchain Mock Service initialized (in-memory ledger)
+2026-02-11 02:55:16.173 | INFO     | app.api.v1.evidence:_seed_demo_evidence:133 - Seeded 5 demo evidence items
+2026-02-11 02:55:16.302 | INFO     | app.main:startup:51 - 🚀 Crime Evidence Management API starting in development mode
+2026-02-11 02:55:16.302 | INFO     | app.main:startup:52 - 📄 API docs: http://0.0.0.0:8000/api/docs
+2026-02-11 02:58:21.441 | INFO     | app.services.auth:_seed_demo_users:80 - Seeded 5 demo users
+2026-02-11 02:58:21.467 | INFO     | app.services.ipfs:__init__:26 - IPFS Mock Service initialized. Storage: E:\PROJECTS FOR DEBOPAM\Crime systems\backend\mock_ipfs_storage
+2026-02-11 02:58:21.471 | INFO     | app.services.blockchain:__init__:24 - Blockchain Mock Service initialized (in-memory ledger)
+2026-02-11 02:58:21.471 | INFO     | app.api.v1.evidence:_seed_demo_evidence:133 - Seeded 5 demo evidence items

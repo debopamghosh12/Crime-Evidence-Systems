@@ -103,3 +103,13 @@ async def get_blockchain_status(
         "peer": "peer0.org1.evidence.com",
         "status": "active" if blockchain_service.is_connected else "disconnected",
     }
+
+
+@router.get("/status/public")
+async def get_blockchain_status_public():
+    """Public blockchain status (no auth required) for TopNav and landing page."""
+    return {
+        "connected": blockchain_service.is_connected,
+        "status": "active" if blockchain_service.is_connected else "disconnected",
+        "network": "evidence-channel",
+    }
