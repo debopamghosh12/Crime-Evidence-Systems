@@ -1,0 +1,4 @@
+2026-02-11 02:35:46.770 | INFO     | app.services.auth:_seed_demo_users:80 - Seeded 5 demo users
+2026-02-11 02:35:46.803 | INFO     | app.services.ipfs:__init__:26 - IPFS Mock Service initialized. Storage: E:\PROJECTS FOR DEBOPAM\Crime systems\backend\mock_ipfs_storage
+2026-02-11 02:35:46.809 | INFO     | app.services.blockchain:__init__:24 - Blockchain Mock Service initialized (in-memory ledger)
+2026-02-11 02:35:46.810 | INFO     | app.api.v1.evidence:_seed_demo_evidence:133 - Seeded 5 demo evidence items
